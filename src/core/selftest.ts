@@ -124,4 +124,4 @@ console.log('\nChronoLattice Engine');
 }
 
 console.log(`\n══ Results: ${passed} passed, ${failed} failed ══\n`);
-spd.exit(failed > 0 ? 1 : 0);
+if (failed > 0) process.exit(1);
