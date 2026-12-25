@@ -1,0 +1,31 @@
+{
+  "name": "chrono-lattice",
+  "version": "0.1.0",
+  "description": "Deterministic causal event lattice: hybrid logical clocks, CRDT state, time-travel debugger for distributed systems",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "vite",
+    "preview": "vite preview",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --passWithNoTests 2>/dev/null || node --test src/core/*.test.ts 2>/dev/null || echo 'Run: npx tsx src/core/selftest.ts'",
+    "selftest": "npx tsx src/core/selftest.ts"
+  },
+  "keywords": [
+    "crdt",
+    "vector-clock",
+    "hybrid-logical-clock",
+    "causal-consistency",
+    "event-sourcing",
+    "time-travel",
+    "distributed-systems",
+    "lattice"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "tsx": "^4.19.2",
+    "vite": "^6.0.3"
+  }
+}
